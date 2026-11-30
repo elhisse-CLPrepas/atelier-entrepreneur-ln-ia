@@ -8,12 +8,21 @@ Projet pédagogique repris du contenu public de https://guide-entrepreneurship-a
 
 ## Lancer V1
 
+**[Ouvrir le site sur le serveur local](http://127.0.0.1:8092/)**
+
+Le serveur doit être actif sur cet ordinateur. Depuis PowerShell, rejoindre le dossier puis lancer :
+
 ```powershell
+cd 'D:\ATELIERS-Challenge-100-AUTOMNE\ATELIERS-MODULE-05\atelier-seance-20-ln-ia\atelier-entrepreneur-ln-ia'
 node tools/build.mjs
-python -m http.server 8092 --directory dist
+python -m http.server 8092 --bind 127.0.0.1 --directory dist
 ```
 
-Ouvrir http://localhost:8092/ . Le worker nécessite localhost ou HTTPS. Après sa première activation, couper le réseau et recharger : les journées sont disponibles ; ChatGPT et Gemini demandent une connexion. Le mode hors ligne n’est pas synonyme d’accès hors ligne à ces services.
+Garder ce terminal ouvert ; `Ctrl+C` arrête le serveur. Seul le site construit dans `dist` est servi. Le lien ci-dessus fonctionne sur cet ordinateur.
+
+Le worker nécessite localhost ou HTTPS. Pour tester le mode hors connexion : attendre sa première activation, couper le réseau et recharger, puis vérifier les journées. ChatGPT et Gemini demandent une connexion. Le mode hors ligne n’est pas synonyme d’accès hors ligne à ces services.
+
+Contrôle du 30 novembre 2026 : build RÉUSSI ; accueil et manifeste HTTP 200 sur `http://127.0.0.1:8092/`. Navigation interactive, langues et mode hors connexion : NON TESTÉ lors de ce démarrage.
 
 ## Préparer V2 par clonage
 
@@ -28,4 +37,8 @@ Lancer le clone sur un autre port (8093) : chaque installation PWA a sa portée 
 
 ## Périmètre de livraison
 
-Ce projet et son clone restent locaux. Aucun déploiement entrepreneur n’est annoncé. Le build publie uniquement les fichiers explicitement listés dans `deployment.json` ; les archives sources et documents de travail restent hors du site.
+La V1 est préparée pour le versionnement GitHub ; le clone V2 reste distinct. Aucun déploiement entrepreneur n’est annoncé. Le build publie uniquement les fichiers explicitement listés dans `deployment.json` ; les archives sources et documents de travail restent hors du site.
+
+## Versionnement
+
+Voir [VERSIONNEMENT.md](VERSIONNEMENT.md) pour la destination GitHub, les contrôles et les commandes de reprise.
