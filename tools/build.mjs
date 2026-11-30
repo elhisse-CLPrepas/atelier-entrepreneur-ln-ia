@@ -17,7 +17,7 @@ async function walk(dir){let files=[];for(const entry of await readdir(dir,{with
 const files=(await walk(out)).filter(p=>!p.endsWith('service-worker.js')&&!p.endsWith('.htaccess')).sort();
 const hash=createHash('sha256');for(const p of files)hash.update(await readFile(p));
 const revision=hash.digest('hex').slice(0,16);
-const shell=files.map(p=>'./'+path.relative(out,p).split(path.sep).join('/'));
+const shell=files.map(p=>'./'+path.relative(out,p).split(path.sep).join('/')).filter(p=>!p.startsWith('./.'));
 const sw=`const PREFIX=${JSON.stringify(config.cachePrefix)}+encodeURIComponent(self.registration.scope)+'-';
 const CACHE=PREFIX+${JSON.stringify(revision)};
 const SHELL=${JSON.stringify(shell)};
