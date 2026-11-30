@@ -1,0 +1,54 @@
+{
+  "source": "https://guide-entrepreneurship-ai.vercel.app/",
+  "scope": "Ressources publiques côté navigateur ; aucun code serveur privé ni dépôt source non publié",
+  "records": [
+    {
+      "url": "https://guide-entrepreneurship-ai.vercel.app/",
+      "path": "00-SOURCE-ORIGINALE/site/index.html",
+      "size": 462,
+      "sha256": "aadaae6c1e78c1b1f1409982a0121cb1ef704af17e6b0dc803044fe6b1f678a2"
+    },
+    {
+      "url": "https://guide-entrepreneurship-ai.vercel.app/vite.svg",
+      "path": "00-SOURCE-ORIGINALE/site/vite.svg",
+      "size": 1497,
+      "sha256": "4a748afd443918bb16591c834c401dae33e87861ab5dbad0811c3a3b4a9214fb"
+    },
+    {
+      "url": "https://guide-entrepreneurship-ai.vercel.app/assets/index-pz0bWmAa.js",
+      "path": "00-SOURCE-ORIGINALE/site/assets/index-pz0bWmAa.js",
+      "size": 319308,
+      "sha256": "f0fb135f5361f57c2dd8a08b3b0cfff3edce6c8bed791fe973e2ce4eb31eb0f1"
+    },
+    {
+      "url": "https://guide-entrepreneurship-ai.vercel.app/assets/index-DEONL0VZ.css",
+      "path": "00-SOURCE-ORIGINALE/site/assets/index-DEONL0VZ.css",
+      "size": 23814,
+      "sha256": "41c57d033b980222c188feab1a58cadf820d5967532d208d3eb317a98e075b14"
+    },
+    {
+      "url": "https://guide-entrepreneurship-ai.vercel.app/assets/index-pz0bWmAa.js",
+      "path": "00-SOURCE-ORIGINALE/site/assets/index-pz0bWmAa.js",
+      "size": 319308,
+      "sha256": "f0fb135f5361f57c2dd8a08b3b0cfff3edce6c8bed791fe973e2ce4eb31eb0f1"
+    },
+    {
+      "url": "https://guide-entrepreneurship-ai.vercel.app/assets/index-DEONL0VZ.css",
+      "path": "00-SOURCE-ORIGINALE/site/assets/index-DEONL0VZ.css",
+      "size": 23814,
+      "sha256": "41c57d033b980222c188feab1a58cadf820d5967532d208d3eb317a98e075b14"
+    },
+    {
+      "url": "https://guide-entrepreneurship-ai.vercel.app/vite.svg#IconifyId1813088fe1fbc01fb466",
+      "path": "00-SOURCE-ORIGINALE/site/vite.svg",
+      "size": 1497,
+      "sha256": "4a748afd443918bb16591c834c401dae33e87861ab5dbad0811c3a3b4a9214fb"
+    },
+    {
+      "url": "https://guide-entrepreneurship-ai.vercel.app/vite.svg#IconifyId1813088fe1fbc01fb467",
+      "path": "00-SOURCE-ORIGINALE/site/vite.svg",
+      "size": 1497,
+      "sha256": "4a748afd443918bb16591c834c401dae33e87861ab5dbad0811c3a3b4a9214fb"
+    }
+  ]
+}
