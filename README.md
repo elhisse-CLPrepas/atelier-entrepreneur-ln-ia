@@ -42,3 +42,7 @@ La V1 est préparée pour le versionnement GitHub ; le clone V2 reste distinct. 
 ## Versionnement
 
 Voir [VERSIONNEMENT.md](VERSIONNEMENT.md) pour la destination GitHub, les contrôles et les commandes de reprise.
+
+## Archive source locale
+
+Le dossier `00-SOURCE-ORIGINALE/` est conservé uniquement sur cet ordinateur et exclu du suivi Git courant. Un nouveau clone ne contient pas cette archive. Les anciens commits et tags la conservent dans leur historique. Aucun déploiement ne fait partie de ce retrait.
