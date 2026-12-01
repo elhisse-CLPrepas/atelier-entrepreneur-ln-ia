@@ -46,3 +46,7 @@ Voir [VERSIONNEMENT.md](VERSIONNEMENT.md) pour la destination GitHub, les contr�
 ## Archive source locale
 
 Le dossier `00-SOURCE-ORIGINALE/` est conservé uniquement sur cet ordinateur et exclu du suivi Git courant. Un nouveau clone ne contient pas cette archive. Les anciens commits et tags la conservent dans leur historique. Aucun déploiement ne fait partie de ce retrait.
+
+## Application publique - 1 decembre 2026
+
+Application : https://elhisse-clprepas.github.io/atelier-entrepreneur-ln-ia/ . Utiliser le menu du navigateur pour installer ou ajouter cette application sur votre appareil. Voir [la preuve de deploiement](PREUVE-DEPLOIEMENT-PAGES.md) pour les controles et leurs limites. Les mentions anterieures de non-deploiement decrivent les operations precedentes.
