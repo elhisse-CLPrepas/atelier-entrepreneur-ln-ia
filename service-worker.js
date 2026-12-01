@@ -1,5 +1,5 @@
 const PREFIX="lnia-entrepreneur-"+encodeURIComponent(self.registration.scope)+'-';
-const CACHE=PREFIX+"382b415ca7216e9d";
+const CACHE=PREFIX+"be87414f4e97fc4a";
 const SHELL=["./assets/icons/favicon.svg","./assets/icons/icon-192.png","./assets/icons/icon-512.png","./assets/index-DEONL0VZ.css","./assets/index-pz0bWmAa.js","./assets/og-cover.png","./assets/og-cover.svg","./index.html","./manifest.webmanifest","./vite.svg"];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL))));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith(PREFIX)&&k!==CACHE)await caches.delete(k);await self.clients.claim();})()));
